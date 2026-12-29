@@ -4,6 +4,18 @@
 
 ---
 
+## Screenshots
+
+| Organic Tonal (Sage) | Organic Tonal (Lavender) | Thread Reader |
+| :---: | :---: | :---: |
+| ![Organic Sage](screenshots/01-inbox-organic-sage.jpg) | ![Organic Lavender](screenshots/02-inbox-organic-lavender.jpg) | ![Thread Reader](screenshots/05-thread-reader.jpg) |
+
+| Mono M3E (Light) | Mono M3E (Dark) | Connect Any Provider |
+| :---: | :---: | :---: |
+| ![Mono Light](screenshots/03-inbox-mono-light.jpg) | ![Mono Dark](screenshots/04-inbox-mono-dark.jpg) | ![Providers](screenshots/06-providers-connect.png) |
+
+---
+
 ## Features
 
 - **Universal Multi-Provider Engine**
